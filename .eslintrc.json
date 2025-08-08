@@ -1,0 +1,14 @@
+{
+	"root": true,
+	"extends": [
+		"@nodecraft/eslint-config/typescript"
+	],
+	"plugins": [
+		"unicorn",
+		"json"
+	],
+	"rules": {
+		"n/no-unsupported-features/es-syntax": "off",
+		"n/no-unsupported-features/node-builtins": "off"
+	}
+}
